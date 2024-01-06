@@ -42,6 +42,10 @@ main .main{
     border-radius:10px;
 }
 
+nav a:hover{
+    background-color: green
+}
+
 
 
 
