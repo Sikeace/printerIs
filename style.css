@@ -26,10 +26,9 @@ nav a{
     color:black;
 }
 
-main .text{
+main .main{
     display:flex;
     flex-direction:row-reverse;
-
 }
 .main p{
     display:flex;
@@ -38,11 +37,9 @@ main .text{
     color:white;
     align-items:end;
     font-size:30px;
-    background-color: #B2AC88;
-    opacity: 50%;
+    background-color:rgba(178, 172, 136, 0.5);
     padding:10px;
     border-radius:10px;
-
 }
 
 
