@@ -50,8 +50,10 @@ nav a:hover{
 
 .productdisplaybox{
     width:500px;
-    margin-top:180px;   
-    margin-left:600px;
+    position:fixed;
+    top:800px;
+    left:600px;
+
 }
 
 .productdisplaybox h4{
