@@ -48,31 +48,18 @@ nav a:hover{
     background-color: #94a89a;
 }
 
-.productdisplaybox{
-    width:500px;
-    position:fixed;
-    top:800px;
-    left:600px;
-
+.productcardholder{
+    width:100%;
 }
-
-.productdisplaybox h4{
-    color:white;
-    font-size:30px;
-}
-
-.productdisplaybox p{
-    color:white;
-    font-size:20px;
-}
-
 .productcard{
-    display:flex;
-    margin:auto;
+    width:40%;
+    height:400px;
+    display:flex; 
+    justify-content: row-reverse;
+    align-items:center;
     gap:10px;
-    width:400px;
-    rotate:-3deg;
 }
+
 
 .productcarditems{
     padding:10px;
@@ -80,12 +67,22 @@ nav a:hover{
     border-radius:10px;
 }
 
-.photo{
-    width:100px;
+.productcarditems h4{
+    color:white;
+    font-size:30px;
 }
 
+.productcarditems p{
+    color:white;
+    font-size:20px;
+}
+
+.photo{
+    width:400px;
+}
 .photo img{
     width:100%;
+    border-radius:10px;
 }
 
 
