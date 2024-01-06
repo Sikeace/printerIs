@@ -48,6 +48,44 @@ nav a:hover{
     background-color: #94a89a;
 }
 
+.productdisplaybox{
+    width:500px;
+    margin-top:180px;   
+    margin-left:600px;
+}
+
+.productdisplaybox h4{
+    color:white;
+    font-size:30px;
+}
+
+.productdisplaybox p{
+    color:white;
+    font-size:20px;
+}
+
+.productcard{
+    display:flex;
+    margin:auto;
+    gap:10px;
+    width:400px;
+    rotate:-3deg;
+}
+
+.productcarditems{
+    padding:10px;
+    border:1px solid pink;
+    border-radius:10px;
+}
+
+.photo{
+    width:100px;
+}
+
+.photo img{
+    width:100%;
+}
+
 
 
 
