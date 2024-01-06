@@ -24,6 +24,8 @@ nav a{
     text-decoration:underline;
     font-size:20px;
     color:black;
+    padding:20px;
+    transition: 0.5s;
 }
 
 main .main{
@@ -39,11 +41,11 @@ main .main{
     font-size:30px;
     background-color:rgba(178, 172, 136, 0.5);
     padding:10px;
-    border-radius:10px;
+    border-radius:10px 0px 0px 10px;
 }
 
 nav a:hover{
-    background-color: green
+    background-color: #94a89a;
 }
 
 
