@@ -7,7 +7,8 @@ body{
     background-size: cover;
 }
 header{
-
+    position:sticky;
+    top:0;
 }
 nav{
     width:80%;
@@ -25,18 +26,27 @@ nav a{
     color:black;
 }
 
-main .main{
+main .text{
     display:flex;
-    align-items: end;
     flex-direction:row-reverse;
+
 }
-main p{
+.main p{
     display:flex;
-    height:300px;
-    width:500px;
-    text-align: left;
+    margin-top:350px;
+    width:40%;
+    color:white;
     align-items:end;
+    font-size:30px;
+    background-color: #B2AC88;
+    opacity: 50%;
+    padding:10px;
+    border-radius:10px;
+
 }
+
+
+
 
 
 
