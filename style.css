@@ -64,10 +64,11 @@ nav a:hover{
 }
 
 .productcarditems{ 
-    width:400px;
+    width:300px;
     padding:10px;
     border:1px solid pink;
     border-radius:10px;
+    margin: 10px;
 }
 
 .productcarditems h4{
@@ -81,11 +82,14 @@ nav a:hover{
 }
 
 .photo{
-    width:400px;
+    width:300px;
 }
 .photo img{
     width:100%;
     border-radius:10px;
+}
+div.form{
+    margin-top: 400 px;
 }
 
 
