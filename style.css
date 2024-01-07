@@ -3,8 +3,8 @@
     padding:0px;
 }
 body{
-    background: url(./printerphoto.jpg);
-    background-size: cover;
+    background-color: #ede7d9;
+    
 }
 header{
     position:sticky;
@@ -23,18 +23,16 @@ nav ul{
 }
 
 nav a{
-    text-decoration:underline;
+    text-decoration:none;
     font-size:20px;
     color:black;
     padding:20px;
-    background-color:rgba(178, 172, 136, 0.8);
     border-radius:10px;
     transition: 0.5s;
 }
 
 main .main{
     display:flex;
-    flex-direction:row-reverse;
 }
 .main p{
     display:flex;
@@ -46,57 +44,12 @@ main .main{
     background-color:rgba(178, 172, 136, 0.5);
     padding:10px;
     border-radius:10px 0px 0px 10px;
+    justify-content: space-between;
+
 }
 
 nav a:hover{
-    background-color: #94a89a;
+    background-color: #A49694;
+    text-decoration: underline;
 }
-
-.productcardholder{
-    width:100%;
-}
-
-.productcards{
-    display:flex;
-    justify-content: end;
-    height:400px;
-    gap:10px;
-}
-
-.productcarditems{ 
-    width:300px;
-    padding:10px;
-    border:1px solid pink;
-    border-radius:10px;
-    margin: 10px;
-}
-
-.productcarditems h4{
-    color:white;
-    font-size:30px;
-}
-
-.productcarditems p{
-    color:white;
-    font-size:20px;
-}
-
-.photo{
-    width:300px;
-}
-.photo img{
-    width:100%;
-    border-radius:10px;
-}
-div.form{
-    margin-top: 400 px;
-}
-
-
-
-
-
-
-
-
 
