@@ -26,24 +26,33 @@
         </header>
         <br>
         <br>
-        <div.form>
-        <form onsubmit="">
-        <label>First Name :</label><input type="text" name="fname">
-		<br>
-		<br>
-        <label>Last Name :</label><input type="text" name="lname">
         <br>
-        <br>    
-        <label>Mobile Number :</label><input type="text" name="mobileNo">
-        <br>
-        <br>
-        <label>Email :</label><input type="text" name="Email" placeholder="name@domain.com">
-        <br>
-        <br>
-        <label>Gender :</label><input type="radio" name="gender" value="Male" checked>Male<input type="radio" name="gender" value="female">Female
-        <br>
-        <br>
-        <input type="submit" Value="Submit Button">
+        <div id="Registercontainer">
+            <div class="RegForm">
+              <h1>printdogs</h1>
+              <div id="back_glob">
+                <div id="back_form">
+                  <form method="POST">
+                    <label for="fname">FIRST NAME</label>
+                    <input type="text" name="FName" id="fname" />
+                    <br/>
+                    <label for="sname">LAST NAME</label>
+                    <input type="text" name="SNAME" id="sname" />
+                    <br/>
+                    <label for="email">EMAIL ADDRESS</label>
+                    <input id="email" name="email" type="text" />
+                    <br/>
+                    <label for="uname">CREATE YOUR USERNAME</label>
+                    <input name="uname" type="text" id="uname" />
+                    <br/>
+                    <label for="password">CREATE PASSWORD</label>
+                    <input name="pass" type="password" id="password"/>
+                    <br/>
+                    <input type="submit" name="valid" value="REGISTER" />
+                  </form>
+                </div>
+              </div>
+            </div>
 		
                  
         </form>
