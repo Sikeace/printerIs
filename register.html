@@ -5,6 +5,7 @@
 		<meta charset="utf-8">
 		<meta content="author" name="author">
 		<link rel = "stylesheet" href="style.css">
+    <script href = "Formvalidation.js"></script>
 	</head>	
 
 	<body>
@@ -19,44 +20,96 @@
                     <li><a href="research.html">RESEARCH</a></li>
                     <li><a href="register.html">REGISTER</a></li>
                 </ul>
+
             </nav>
-            <main>
-                <p>
-                </p>
-            </main>
+            
         </header>
+      
         <br>
         <br>
         <br>
-        <div id="Registercontainer">
-            <div class="RegForm">
-              <h1>Don't have an account, Register here</h1>
-              <br>
-              <div id="back_glob">
-                <div id="back_form">
-                  <form method="POST">
-                    <label for="fname">FIRST NAME</label>
-                    <input type="text" name="FName" id="fname" />
-                    <br/>
-                    <label for="sname">LAST NAME</label>
-                    <input type="text" name="SNAME" id="sname" />
-                    <br/>
-                    <label for="email">EMAIL ADDRESS</label>
-                    <input id="email" name="email" type="text" />
-                    <br/>
-                    <label for="uname">CREATE YOUR USERNAME</label>
-                    <input name="uname" type="text" id="uname" />
-                    <br/>
-                    <label for="password">CREATE PASSWORD</label>
-                    <input name="pass" type="password" id="password"/>
-                    <br/>
-                    <input type="submit" name="valid" value="REGISTER" />
-                  </form>
-                </div>
-              </div>
+        <div class ="RegContainer">
+          <div class="register">
+
+          <form name="register" onsubmit="validateform()">
+            <h1>Don't Have an account? Login </h1>
+            <br>
+            <br>
+
+            <label for="fname">FIRST NAME</label>
+            <input type="text" name="FName"  >
+            <br>
+            <br>
+            <label for="sname">LAST NAME</label>
+            <input type="text" name="SNAME"  >
+            <br>
+            <br>
+            <label for="email">EMAIL ADDRESS</label>
+            <input  name="email" type="text" >
+            <br>
+            <br>
+            <label for="uname">CREATE USERNAME</label>
+            <input name="uname" type="text"  >
+            <br>
+            <br>
+            <label for="password">CREATE PASSWORD</label>
+            <input name="Cpass" type="password" >
+            <br>
+            <br>
+            <label for="password">CONFIRM PASSWORD</label>
+            <input name="pass" type="password" >
+            <br>
+            <br>
+            <input style="background-color: rgb(12, 245, 47);
+            height: 30px; 
+            width: 90px;
+            border: none;
+            border-radius: 5px;
+            font-size: 15px;" type="submit" name="valid" value="REGISTER" />
+          </form>
+        </div>
+        <div class="login">
+          <form  method="post">
+            <h1>Have an account? Login </h1>
+            <br>
+            <label for="uname"><b>Username or Emil</b></label>
+            <input type="text" placeholder="Enter Username / email" name="uname" >
+            <br>
+            <br>
+        
+            <label for="psw"><b>Password</b></label>
+            <input type="password" placeholder="Enter Password" name="psw" >
+            <br>
+            <br>
+            <div class="logme">
+            <div class="log">
+            <button type="submit" style="    background-color: rgb(12, 245, 47);
+                                              height: 20px; 
+                                              width: 70px;
+                                              border: none;
+                                              border-radius: 5px;
+                                              font-size: 15px;">
+              Login</button>
+            <label>
+              <input type="checkbox" checked="checked" name="remember"> Remember me
+            </label>
             </div>
             <br>
             <br>
+          <button type="button" class="cancelbutton">Cancel</button>
+      </div>
+          
+        </form>
+
+        </div>
+
+
+
+        </div>
+      
+
+        
+        
           
 	</body>
 </html>
