@@ -5,7 +5,8 @@
 		<meta charset="utf-8">
 		<meta content="author" name="author">
 		<link rel = "stylesheet" href="/css/style.css">
-    <script href = "Formvalidation.js"></script>
+    <script type="text/javascript"src = "/javascript/Formvalidation.js"></script>
+
 	</head>	
 
 	<body>
@@ -33,7 +34,7 @@
           <div class="register">
 
           <form name="register" onsubmit="validateform()">
-            <h1>Don't Have an account? Login </h1>
+            <h1>Don't Have an account? SignUp </h1>
             <br>
             <br>
 
@@ -61,20 +62,16 @@
             <input name="pass" type="password" >
             <br>
             <br>
-            <input style="background-color: rgb(12, 245, 47);
-            height: 30px; 
-            width: 90px;
-            border: none;
-            border-radius: 5px;
+            <input style="background-color: rgb(12, 245, 47);height: 30px; width: 90px;border: none;border-radius: 5px;
             font-size: 15px;" type="submit" name="valid" value="REGISTER" />
           </form>
         </div>
         <div class="login">
-          <form  method="post">
+          <form name="login" onsubmit="Formvalidate()">
             <h1>Have an account? Login </h1>
             <br>
-            <label for="uname"><b>Username or Emil</b></label>
-            <input type="text" placeholder="Enter Username / email" name="uname" >
+            <label for="uname"><b>Username or Email</b></label>
+            <input type="text" placeholder="Enter Username / email" name="username" >
             <br>
             <br>
         
@@ -84,23 +81,18 @@
             <br>
             <div class="logme">
             <div class="log">
-            <button type="submit" style="    background-color: rgb(12, 245, 47);
-                                              height: 20px; 
-                                              width: 70px;
-                                              border: none;
-                                              border-radius: 5px;
-                                              font-size: 15px;">
-              Login</button>
+              <input style="background-color: rgb(12, 245, 47);height: 20px; width: 70px;border: none;border-radius: 5px;
+              font-size: 15px;" type="submit" name="valid" value="Login" >
             <label>
               <input type="checkbox" checked="checked" name="remember"> Remember me
             </label>
             </div>
             <br>
             <br>
-          <button type="button" class="cancelbutton">Cancel</button>
-      </div>
+           <a href="/pages/register.html" ><button type="button" class="cancelbutton">Cancel</button></a>
+        
           
-        </form>
+          </form>
 
         </div>
 
