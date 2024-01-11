@@ -3,7 +3,7 @@
     padding:0px;
 }
 body{
-    background-color: #ede7d9;
+    background-color: #cedfdf;
     
 }
 header{
@@ -14,7 +14,7 @@ header{
 nav{
     width:80%;
     margin:50px 90px auto;
-    background-color: #ede7d9;
+    background-color: #cedfdf;
     height: 50px;
 }
 nav ul{
@@ -47,8 +47,28 @@ main .main{
     padding:10px;
     border-radius:10px 0px 0px 10px;
     justify-content: space-between;
-
 }
+.products {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color:#000;
+    margin-top: 100px;
+}  
+.products p{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family:'Times New Roman', Times, serif;
+}
+img.navlogo{
+    width:30px;
+    height:30px;
+    background-color:#8fb8ca ;
+    padding:10px;
+    border-radius:50%;
+}
+
 
 nav a:hover{
     background-color: #A49694;
