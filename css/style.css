@@ -16,11 +16,15 @@ nav{
     margin:50px 90px auto;
     background-color: #cedfdf;
     height: 50px;
+    
+    
 }
 nav ul{
     display:flex;
     list-style:none;
     gap:50px;
+    
+    
 
 }
 
@@ -146,7 +150,10 @@ nav a:hover{
   button:hover {
     opacity: 0.8;
   }
- 
+
+.index{
+background-color: #667b87;
+}
 
   
   
