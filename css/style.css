@@ -145,15 +145,18 @@ nav a:hover{
     border-radius: 5px;
     font-size: 20px;
 }
-
-
   button:hover {
     opacity: 0.8;
-  }
-
-.index{
-background-color: #667b87;
 }
+.images img {
+    border-radius: 6px;
+    align-content: center;
+
+} 
+.images .prodimg{
+    height: 300px;
+    width : 400px;
+} 
 
   
   
