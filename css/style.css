@@ -16,11 +16,15 @@ nav{
     margin:50px 90px auto;
     background-color: #cedfdf;
     height: 50px;
+    
+    
 }
 nav ul{
     display:flex;
     list-style:none;
     gap:50px;
+    
+    
 
 }
 
