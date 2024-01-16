@@ -162,12 +162,11 @@ nav a:hover{
     width:70%;
     margin:auto;
     border-radius: 6px;
-    align-content: center;
-
 }
 
 .images .headimg{
     width:90%;
+    margin:auto;
     transition: 0.4S ease-in-out;
     padding: 20px;
 } 
@@ -185,8 +184,10 @@ nav a:hover{
 .images .otherimg{
     display:flex;
     flex-wrap: wrap;
-    width:100%;
-
+    justify-content: center;
+    width:80%;
+    margin:auto;
+    gap:20px;
 }
 
     
