@@ -9,25 +9,28 @@ body{
 header{
     background-color: #cedfdf;
     display:flex;
+    width:100%;
+    margin:auto;
     justify-content: space-between;
-    padding:0px 100px;
     align-items:center;
     position:fixed;
     top:0;
     left:0;
-    
+    z-index: 2;
 }
 header figure{
     width:150px;
     height:auto;
-
 }
+
 header figure img{
     width:100%;
 }
+
 nav{
     height: 50px;
 }
+
 nav ul{
     display:flex;
     list-style:none;
