@@ -157,6 +157,13 @@ nav a:hover{
     height: 300px;
     width : 400px;
 } 
+.table{
+    display: flex;
+    justify-content: center;
+    width:90%;
+    margin: auto;
+    
+}
 
   
   
