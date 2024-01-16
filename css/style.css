@@ -7,25 +7,29 @@ body{
     
 }
 header{
+    background-color: #cedfdf;
+    display:flex;
+    justify-content: space-between;
+    padding:0px 100px;
+    align-items:center;
     position:sticky;
     top:0;
+}
+header figure{
+    width:150px;
+    height:auto;
 
 }
+header figure img{
+    width:100%;
+}
 nav{
-    width:80%;
-    margin:50px 90px auto;
-    background-color: #cedfdf;
     height: 50px;
-    
-    
 }
 nav ul{
     display:flex;
     list-style:none;
     gap:50px;
-    
-    
-
 }
 
 nav a{
@@ -41,6 +45,7 @@ nav a{
 main .main{
     display:flex;
 }
+
 .main p{
     display:flex;
     margin-top:350px;
@@ -148,14 +153,38 @@ nav a:hover{
   button:hover {
     opacity: 0.8;
 }
-.images img {
+.images{
+    width:70%;
+    margin:auto;
     border-radius: 6px;
     align-content: center;
 
+}
+
+.images .headimg{
+    width:100%;
+
 } 
+.images .headimage{
+    width:100%;
+    height:800px;
+    margin:auto;
+    border-radius:20px;
+    margin:10px 0px;
+    border-radius:30px;
+    box-shadow:0px 0px 15px #8fb8ca;
+}
+.images .otherimg{
+    display:flex;
+    flex-wrap: wrap;
+    width:100%;
+}
 .images .prodimg{
     height: 300px;
-    width : 400px;
+    width : 390px;
+    border-radius:20px;
+    margin:auto;
+    padding:1px;
 } 
 .table{
     display: flex;
