@@ -47,22 +47,7 @@ nav a{
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-main .main{
-    display:flex;
-}
 
-.main p{
-    display:flex;
-    margin-top:350px;
-    width:40%;
-    color:white;
-    align-items:end;
-    font-size:30px;
-    background-color:rgba(178, 172, 136, 0.5);
-    padding:10px;
-    border-radius:10px 0px 0px 10px;
-    justify-content: space-between;
-}
 .products {
     display: flex;
     align-items: center;
@@ -138,14 +123,6 @@ nav a:hover{
    
     
 }
-/* .canclebtn{
-    display: flex;
-    justify-content: space-between;
-    background-color: #907672;
-    width: 20px;    
-    height: 20px;
-   
-/* }  */
 
 .cancelbutton{
     background-color: red;
