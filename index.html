@@ -37,8 +37,37 @@
                         <div class="link"><a>Printer Ink</a></div>
                         <div class="link"><a>Printer Product</a></div>
                     </div>
-                    <div class="immage"><img src="/images/printer13.jpg" alt=""></div>
+                    <div class="immage">
+                        <div id="img">
+                          <img src="/images/printer1.png">
+                        </div>
+                      </div>
+                      </div>
                 </div>
+                
+  <script>
+    var images = ['/images/printer13.jpg', '/images/printer19.png', '/images/printer20.png', '/images/printer17.png', '/images/printer1.png'];
+
+    var x = 0;
+    var imgs = document.getElementById('img');
+    setInterval(slider, 3000);
+
+    function slider() {
+
+      if (x < images.length) 
+        {
+          x = x + 1;
+        } 
+
+      else 
+        {
+        x = 1;
+        }
+
+
+      imgs.innerHTML = "<img src=" + images[x - 1] + ">";
+    }
+  </script>
                 <div class="para">
                     <p>
                         What is Lorem Ipsum?
@@ -58,4 +87,29 @@
             </div>
         </main>
     </body>
+    <footer>
+      <div class="footerlogo">
+        <img src="/images/printer22.jpg" alt="">
+        <h6>powered by Damiprinter</h6>
+      </div>
+      <div class="copyright">
+        <h6> &#169 2024 Damiprinter privacy policy</h6>
+      </div>
+       
+      <div class="info">
+        <h6>Damiprinter@gmail.com</h6>
+        <h6>+9779110065365</h6>
+        <h6>kamal pokhari,kathmandu,nepal</h6>
+      </div>
+      <div class="sociallogo"><h6>follow us at :</h6>
+        
+        <div class="slogos">
+        <img src="/images/reddit.png" alt="">
+        <img src="/images/facebook.png" alt="">
+        <img src="/images/twitter.png" alt="">
+        <img src="/images/instagram.png" alt="">
+        </div>
+      </div>
+      
+    </footer>
 </html>
