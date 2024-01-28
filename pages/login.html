@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Register</title>
+		<meta charset="utf-8">
+		<meta content="author" name="author">
+		<link rel = "stylesheet" href="/css/style.css">
+    <script type="text/javascript"src = "/javascript/Formvalidation.js"></script>
+
+	</head>	
+
+	<body>
+        <header>
+          <figure>
+            <img src="/images/logo.png" alt="">
+        </figure>
+            <nav>
+                <ul>
+                  <li><a href="../index.html">HOME</a></li>
+                  <li><a href="/pages/product.html">PRODUCTS</a></li>
+                  <li><a href="/pages/blog.html">BLOG</a></li>
+                  <li><a href="/pages/about.html">ABOUTUS</a></li>
+                  <li><a href="/pages/research.html">RESEARCH</a></li>
+                  <li><a href="/pages/register.html" class="index">REGISTER</a></li>
+                  
+                </ul>
+
+            </nav>
+            
+        </header>
+      
+        <br>
+        <br>
+        <br>
+        <div class="login">
+    <form name="login" onsubmit="Formvalidate()">
+        <h1>Already have an account? SignIn </h1>
+        <br>
+      <br>
+      <label for="uname"><b>Username or Email</b></label>
+      <input type="text" placeholder="Enter Username / email" name="username" >
+      <br>
+      <br>
+  
+      <label for="psw"><b>Password</b></label>
+      <input type="password" placeholder="Enter Password" name="psw" >
+      <br>
+      <br>
+      <div class="logme">
+      <div class="log">
+        <input style="background-color: rgb(12, 245, 47);height: 20px; width: 70px;border: none;border-radius: 5px;
+        font-size: 15px;" type="submit" name="valid" value="Login" >
+      <label>
+        <input type="checkbox" checked="checked" name="remember"> Remember me
+      </label>
+      </div>
+      <br>
+     <a href="/pages/register.html" ><button type="button" class="backbutton">Back</button></a>
+  
+    
+    </form>
+
+  </div>
