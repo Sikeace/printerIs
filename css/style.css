@@ -135,6 +135,8 @@ nav a:hover{
 }
   button:hover {
     opacity: 0.8;
+     scale: 120%;
+       
 }
 .images{
     width:70%;
@@ -170,10 +172,11 @@ nav a:hover{
       footer{
         display: flex;
         width: 100%;
-        height: auto;
+        height: 200px;
         margin: auto;
         justify-content: space-between;
         background-color: #8fb8ca;
+
 
 
       }
@@ -182,6 +185,9 @@ nav a:hover{
         height: auto;
         border-radius: 10px;
         margin-left: 10px;
+        margin-top: 20px;
+        display: flex;
+        
         }
         .footerlogo h6{
             margin-left: 10px;
@@ -225,6 +231,11 @@ nav a:hover{
         justify-content: center;
 
       }
+      .logon :hover{
+    
+        scale: 120%;
+       }
+       
       .photos2{
         display:flex;
         justify-content: center;
