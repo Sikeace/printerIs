@@ -219,8 +219,15 @@ nav a:hover{
         justify-content: center;
         font-size: 25px;
         gap: 10px;
+
         
 
+      }
+      .info img{ 
+        width: 20px;
+        height: auto;
+        border-radius: 10px;
+        margin-right: 20px;
       }
       .slogos{
         display: flex;
