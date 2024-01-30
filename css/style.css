@@ -332,19 +332,177 @@ img {
     background-color: #8fb8ca;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
-
-.contact {
-    padding: 100px;
+img {
+	width: 100%;
 }
 
-#contact .container {
-    width: 80%;
-    height: 100%;
-    margin: 0 auto;
-    max-width: 550px;
-    margin-top: 100px;
-    margin-bottom: 100px;
-    background-color: #8fb8ca;
-    border: 2px solid #000;
-    box-shadow: 0 0 20px #00000028;
+.description {
+	margin-top: 1rem;
+	font-size: 1.5rem;
+	font-weight: 400;
+	color: #727171;
 }
+.title {
+	color: #ff7613;
+	font-weight: 700;
+	font-size: 2rem;
+	text-transform: uppercase;
+}
+
+.item_title {
+	font-size: 1.6rem;
+	color: white;
+	font-weight: 500;
+	margin: 0.8rem 0;
+}
+.item_subtitle {
+	font-size: 1.4rem;
+	color: #727171;
+	font-weight: 400;
+}
+
+/* layouts */
+.containercv {
+	max-width: 1000px;
+	width: 90%;
+	margin: 0 auto;
+	display: grid;
+	padding: 5rem;
+	background: #070707;
+	grid-template-columns: 1fr 1fr;
+	gap: 4rem;
+}
+
+.profile {
+	grid-column: 1 / -1;
+	margin-bottom: 2rem;
+}
+
+/* profile */
+.profile_container {
+	display: flex;
+	gap: 2rem;
+}
+.profile_profileImg {
+    width: 750px;
+    height: 300px;
+}
+.profile_name_firstName {
+	color: white;
+	font-weight: 200;
+	font-size: clamp(2rem, 8 vw, 4rem);
+	text-transform: uppercase;
+	display: block;
+	margin-bottom: -0.8rem;
+}
+.profile_name_lastName {
+	color: #ff7613;
+	font-weight: 700;
+	font-size: clamp(2.5rem, 15vw, 7rem);
+	text-transform: uppercase;
+	display: block;
+}
+.profile_title {
+	font-size: 1.5rem;
+	font-weight: 400;
+	text-transform: uppercase;
+}
+
+.downloadBtn {
+	display: block;
+	text-decoration: underline;
+	font-size: 1.6rem;
+	margin-top: 1rem;
+}
+.downloadBtn:hover {
+	color: #ff7613;
+}
+
+
+/* eduction */
+.edu_item {
+	margin-top: 2rem;
+}
+/*strengths*/
+.strengths_item{
+    margin-top: 2rem;
+}
+#strengths_list .description{
+    margin-top: 1rem;
+    margin-left: 2rem;
+    line-height: 2;
+}
+
+/* details*/
+.details_item {
+	margin-top: 2rem;
+}
+#details_list .description{
+    margin-top: 1rem;
+    margin-left: 2rem;
+    line-height: 2;
+}
+
+
+
+/* Interests */
+.interest_items {
+	margin-top: 2rem;
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 2rem;
+}
+.interest_item {
+	font-size: 1.5rem;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5rem;
+	color: #727171;
+}
+.interest_item svg {
+	width: 2rem;
+}
+
+/* socials */
+.social_items {
+	margin-top: 2rem;
+}
+.social_item {
+	margin-top: 1.5rem;
+	font-size: 1.5rem;
+	display: flex;
+	gap: 0.5rem;
+	align-items: center;
+	justify-content: flex-start;
+	color: #727171;
+}
+.social_item:hover {
+	color: #ff7613;
+}
+.social_item svg {
+	width: 2rem;
+}
+
+hr {
+	grid-column: 1/-1;
+	width: 80%;
+	margin: 0 auto;
+	margin-top: 5rem;
+	margin-bottom: 1rem;
+	border: none;
+	border-top: 2px solid rgba(128, 128, 128, 0.229);
+}
+
+
+
+
+
+
+
+
+
+
+
