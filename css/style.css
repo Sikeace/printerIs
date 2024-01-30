@@ -2,10 +2,7 @@
     margin:0px;
     padding:0px;
 }
-body{
-    background-color: #cedfdf;
-    
-}
+
 header{
     background-color: #cedfdf;
     display:flex;
@@ -107,6 +104,7 @@ nav a:hover{
     width: 100%;
     margin: 70px auto;
     margin-top: 200px;
+    margin-bottom: 200px;
     border: 1px solid;
     background-color: #8fb8ca;
     height: 400px;
@@ -247,6 +245,7 @@ footer{
 .logon{
         display: flex;
         justify-content: center;
+        margin-bottom: 200px ;
 
 }
        
