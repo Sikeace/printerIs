@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 	<head>
-		<title>Product</title>
+		<title>Products</title>
 		<meta charset="utf-8">
 		<meta content="author" name="author">
 		<link rel = "stylesheet" href="/css/style.css">
@@ -17,7 +17,7 @@
             .hover-div {
                 position: relative;
                 width: 20px;
-                height: 80px; /* You can adjust the height as per your requirement */
+                height: 80px; 
                 overflow: hidden;
                 transition: 0.3s ease-in-out;
                 background-color: #03344a; 
@@ -44,6 +44,10 @@
             .hover-div:hover {
                 width: 400px;
             }
+            .hide{
+                display:block;
+            }
+			
     </style>
 	</head>	
 
@@ -73,15 +77,30 @@
             </div>
         </main>
         <div class="images">
-            <div class="headimg">
-                <img class="headimage" src="/images/headimage.jpeg"  alt="">
+            <div class="headimg" style="display:flex; align-items: center;">
+                <div class= "imgs">
+                    <img class="headimage" id="1" src="/images/headimage.jpeg">
+		        <img class="headimage" id="2" src="/images/printer13.jpg">
+
+                </div>
+                <div class = "buton"> <button onclick="toggle()">></button>
+                </div>   
+		<br>
             </div>
             <div class="otherimg">
+
                 <div>
-                    <img class="prodimg" src="/images/printer14.jpg"   alt="">
+                    <div> 
+                        <img class="prodimg" src="/images/printer14.jpg"   alt="">
+                        <div class ="productdis">
+                            <a href="">BUY NOW</a>
+                            <a href=""> DETAILS</a>
+                        </div>
+                    </div>
+                    
                     <div class="hover-div">
                         <p class="hover-div-text">
-                            NPR 60000
+                            ||NPR 60000
                             <br>
                             This is a product. 
                         </p>
@@ -89,9 +108,13 @@
                 </div> 
                 <div>
                     <img class="prodimg" src="/images/printer15.webp"  alt="">
+                    <div class ="productdis">
+                        <a href="">BUY NOW</a>
+                        <a href=""> DETAILS</a>
+                    </div>
                     <div class="hover-div">
                         <p class="hover-div-text">
-                            NPR 70000
+                            ||NPR 70000
                             <br>
                             This is another product.
                         </p>
@@ -99,9 +122,13 @@
                 </div>
                 <div>
                     <img class="prodimg" src="/images/printer16.webp"  alt="">
+                    <div class ="productdis">
+                        <a href="">BUY NOW</a>
+                        <a href=""> DETAILS</a>
+                    </div>
                     <div class="hover-div">
                         <p class="hover-div-text">
-                            NPR 80000
+                            ||NPR 80000
                             <br>
                             This is another and another product.
 
@@ -110,9 +137,13 @@
                 </div>
                 <div>
                     <img class="prodimg" src="/images/printer21.jpeg"  alt="">
+                    <div class ="productdis">
+                        <a href="">BUY NOW</a>
+                        <a href=""> DETAILS</a>
+                    </div>
                     <div class="hover-div">
                         <p class="hover-div-text">
-                            NPR 90000 
+                            ||NPR 90000 
                             <br>
                             this is another another another product.
                         </p>
@@ -120,9 +151,13 @@
                 </div>
                 <div>
                     <img class="prodimg" src="/images/printer18.jpeg"  alt="">
+                    <div class ="productdis">
+                        <a href="">BUY NOW</a>
+                        <a href=""> DETAILS</a>
+                    </div>
                     <div class="hover-div">
                         <p class="hover-div-text">
-                            NPR 85000
+                            ||NPR 85000
                             <br>
                             this is another another another another product.
                         </p>
@@ -131,9 +166,13 @@
                 </div>
                 <div>
                     <img class="prodimg" src="/images/printer12.jpg"   alt="">
+                    <div class ="productdis">
+                        <a href="">BUY NOW</a>
+                        <a href=""> DETAILS</a>
+                    </div>
                     <div class="hover-div">
                         <p class="hover-div-text">
-                            NPR 75000
+                            ||NPR 75000
                             <br>
                             this is main and last product of products table.
                         </p>
@@ -142,10 +181,50 @@
             </div>
         </div>
         <footer>
-            <div class="foot">
-                div.
+            <div class="footerlogo">
+                <img src="/images/printer22.jpg" alt="">
+                <h6>powered by Damiprinter</h6>
+              </div>
+              <div class="copyright">
+                <h6> &#169 2024 Damiprinter privacy policy</h6>
+              </div>
+               
+              <div class="info">
+                <h6><img src="/images/email.jpg" alt="">Damiprinter@gmail.com</h6>
+                <h6><img src="/images/phone.png" alt="">+9779110065365</h6>
+                <h6><img src="/images/locationicon.jpg" alt="">kamal pokhari,kathmandu,nepal</h6>
+              </div>
+              <div class="sociallogo"><h6>follow us at :</h6>
+                
+                <div class="slogos">
+                <img src="/images/reddit.png" alt="">
+                <img src="/images/facebook.png" alt="">
+                <img src="/images/twitter.png" alt="">
+                <img src="/images/instagram.png" alt="">
+                </div>
+              </div>
             </div>
         </footer>
 	</body>
-</div>
+    <script type="text/javascript">
+
+        function toggle()
+        {
+            var p1 = document.getElementById('1');
+            var p2 = document.getElementById('2');
+
+            if (p1.style.display == "none") 
+            {
+                p1.style.display = "block";
+                p2.style.display = "none";
+            }
+
+            else
+            {
+                p1.style.display = "none";
+                p2.style.display = "block";
+            }
+        }
+        document.getElementById('1').style.display = "none";
+    </script>
 </html>
