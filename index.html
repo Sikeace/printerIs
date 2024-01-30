@@ -1,223 +1,215 @@
 <!DOCTYPE html>
-<html>
-	<head>
-		<title>Printer Website</title>
-		<meta charset="utf-8">
-		<meta content="author" name="author">
-		<link rel = "stylesheet" href="/css/style.css">
-       <style>
-        .titlee{
-          margin-top: 200px;
-          display: flex;
-          justify-content: center;
-          font-size: 70px;
-          font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-          font-style: italic;
-          color: #07638b;
-      
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="author" content="author">
+    <title>Printer Website</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <style>
+        .titlee {
+            margin-top: 200px;
+            display: flex;
+            justify-content: center;
+            font-size: 70px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-style: italic;
+            color: #07638b;
         }
-        .immage
-      {
-      width: 60%;
-      height: 100%;
-      margin: 20px auto;
-      border-radius: 20px;
-      object-fit: cover ;
-      box-sizing: border-box;
-      
-      overflow: hidden;
-      box-shadow: 5px 5px 10px;
-      }
 
-      img
-      {
-      width: 100%;
-      height:100%;
-      }
-      .links{
-        display: flex;
-        flex-direction: column;
-        margin: 50px 20px;
+        .immage {
+            width: 60%;
+            height: 100%;
+            margin: 20px auto;
+            border-radius: 20px;
+            object-fit: cover;
+            box-sizing: border-box;
+            overflow: hidden;
+            box-shadow: 5px 5px 10px;
+        }
 
-      }
-      .link{
-        display: flex;
-        justify-content: start;
-        padding: 10px;
-        border-radius: 10px;
+        img {
+            width: 100%;
+            height: 100%;
+        }
 
-         
-    } 
-    .link:hover {
-        background-color: #8fb8ca;
-        text-decoration: underline;
-        cursor: pointer;
+        .links {
+            display: flex;
+            flex-direction: column;
+            margin: 50px 20px;
+        }
 
-    }
-    .homeimg{
-      display: flex;
-    align-items: center;
-    justify-content: space-between;
-    color:#000;
-    margin-top: 40px;
-    margin-left: 70px;
-    width:290px;
-    border-radius: 20px;
-    height: 200px;
-    gap: 100px;
-    }
-  .homeimg p{
-      display: flex;
-    align-items: center;
-    gap: 20px;
-    font-family:'Times New Roman', Times, serif;
-    padding: 20px;
-    transition: 0.4s ease-in-out;
-    
-    }
-    .homeimg p:hover{
-    
-    scale: 120%;
-   }
-   .hoovertext{
-    display: flex;
-    justify-content: center;
-   }
-   
-    
+        .link {
+            display: flex;
+            justify-content: start;
+            padding: 10px;
+            border-radius: 10px;
+            color: #083447;
+            border: 2px solid #8fb8ca;
+            box-shadow: 0 0 20px #083447;
+        }
 
+        .link:hover {
+            background-color: #8fb8ca;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+        .para{
+          border: 2px solid black;
+          margin-top: 20px;
+          margin-bottom: 20px;
+          margin-right: 50px;
+          margin-left: 50px;
+          border-radius: 5px;
+          box-shadow: 0 0 20px #083447;
+        }
+        .thepara{
+          display: flex;
+          width: 100%;
+          justify-content: space-around;
+          padding: 30px;
+        }
+        .thepara img{
+          border-radius: 20px;
+          width: 400px;
+          height:300px ;
+          border: 2px solid #8fb8ca;
+          border-color: #083447;
+          box-shadow: 0 0 20px #083447;
+        }
+        .theparacontent{
+          text-align: center;
+          color: #083447;
+          border: 2px solid #8fb8ca;
+          border-radius: 10px;
+          box-shadow: 0 0 20px #083447;
+        }
+        .theparacontent:hover{
+          scale: 120%;
+        }
 
-       </style>
-	</head>	
+       
+    </style>
+</head>
 
-	<body>
-        <header>
-            <figure>
-                <img src="/images/logo.png" alt="">
-            </figure>
-            <nav>
-                <ul>
-                    <li><a href="../index.html" class="index">HOME</a></li>
-                    <li><a href="/pages/product.html">PRODUCTS</a></li>
-                    <li><a href="/pages/blog.html">BLOG</a></li>
-                    <li><a href="/pages/about.html">ABOUTUS</a></li>
-                    <li><a href="/pages/research.html">RESEARCH</a></li>
-                    <li><a href="/pages/register.html">REGISTER</a></li>
-                    
-                </ul>
-            </nav>
-        </header>
-        <div class="titlee">
-          <h1>Damiprinter</h1>
-        </div>
-        <main style="margin-top: 170px;">
-            <div class="main" style="width:100%;  ">
-              <div class="container" style=" display: flex ;  width: 100%; justify-content: space-between; ">
-                <div class="links">
-                  <br>
-                    <div class="link"><a>Printer Paper</a></div>
-                    <br>
-                    <div class="link"><a>Printer Ink</a></div>
-                    <br>
-                    <div class="link"><a>Printer Product</a></div>
-                </div>
-                <div class="immage";>
-                  <div id="img">
-                    <img src="../images/printer1.png">
-                  </div>
-                </div>
-              </div>
+<body>
+<header>
+    <figure>
+        <img src="/images/logo.png" alt="">
+    </figure>
+    <nav>
+        <ul>
+            <li><a href="../index.html" class="index">HOME</a></li>
+            <li><a href="/pages/product.html">PRODUCTS</a></li>
+            <li><a href="/pages/blog.html">BLOG</a></li>
+            <li><a href="/pages/about.html">ABOUTUS</a></li>
+            <li><a href="/pages/research.html">RESEARCH</a></li>
+            <li><a href="/pages/register.html">REGISTER</a></li>
+        </ul>
+    </nav>
+</header>
+<div class="titlee">
+    <h1>Damiprinter</h1>
+</div>
+<main style="margin-top: 170px;">
+    <div class="main" style="width:100%;">
+        <div class="container" style="display: flex; width: 100%; justify-content: space-between;">
+            <div class="links">
+                <br>
+                <div class="link"><a>Printer Paper</a></div>
+                <br>
+                <div class="link"><a>Printer Ink</a></div>
+                <br>
+                <div class="link"><a>Printer Product</a></div>
             </div>
-                
-  <script>
+            <div class="immage">
+                <div id="img">
+                    <img src="../images/printer1.png">
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+<script>
     var images = ['/images/printer13.jpg', '/images/printer19.png', '/images/printer20.png', '/images/printer17.png', '/images/printer1.png'];
-
     var x = 0;
     var imgs = document.getElementById('img');
     setInterval(slider, 3000);
 
     function slider() {
-
-      if (x < images.length) 
-        {
-          x = x + 1;
-        } 
-
-      else 
-        {
-        x = 1;
+        if (x < images.length) {
+            x = x + 1;
+        } else {
+            x = 1;
         }
-
-
-      imgs.innerHTML = "<img src=" + images[x - 1] + ">";
+        imgs.innerHTML = "<img src=" + images[x - 1] + ">";
     }
-  </script>
-                <div class="para">
-                    <p>
-                        What is Lorem Ipsum?
-                        Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
-                        
-                        
-                    </p>
-                </div>
-            </div>
-            <div class="homeimg">
-              <div>
-                <img class="homeimg" src="/images/priterppaper.jpeg"   alt="">
-                <div class="hoover">
-                    <p class="hoovertext">
-                        NPR 60000
-                        <br>
-                        Printer Paper 
-                    </p>
-                </div>
-              </div>
-              <div>
-                <img class="homeimg" src="/images/printerink.jpeg"   alt="">
-                <div class="hoover">
-                    <p class="hoovertext">
-                        NPR 60000
-                        <br>
-                        Printer ink
-                    </p>
-                </div>
-              </div>
-              <div>
-                <img class="homeimg" src="/images/printer2.jpeg"   alt="">
-                <div class="hoover">
-                    <p class="hoovertext">
-                        NPR 60000
-                        <br>
-                        Our Best sellers
-                    </p>
-                </div>
-              </div>
-            </div>
-        </main>
-    </body>
-    <footer>
-      <div class="footerlogo">
+</script>
+<div class="para">
+    <p>
+        What is Lorem Ipsum?
+        Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+    </p>
+</div>
+</body>
+<div class="thepara">
+  <div class="thepara1">
+    <div class="theparaimg">
+      <img src="./images/printerppaper.jpeg" >
+    </div>
+    <div class="theparacontent">
+      <p>
+        NPR 5000
+        <br>
+        Printer Paper
+    </p>
+    </div>
+  </div>
+  <div class="thepara1">
+    <div class="theparaimg">
+      <img src="./images/printerink.jpeg" >
+    </div>
+    <div class="theparacontent">
+      <p>
+        NPR 5000
+        <br>
+        Printer Ink
+    </p>
+    </div>
+  </div>
+  <div class="thepara1">
+    <div class="theparaimg">
+      <img src="./images/printer11.jpg" >
+    </div>
+    <div class="theparacontent">
+      <p>
+        NPR 10000
+        <br>
+        Best Seller
+    </p>
+    </div>
+  </div>
+</div>
+<footer>
+    <div class="footerlogo">
         <img src="/images/printer22.jpg" alt="">
         <h6>powered by Damiprinter</h6>
-      </div>
-      <div class="copyright">
+    </div>
+    <div class="copyright">
         <h6> &#169 2024 Damiprinter privacy policy</h6>
-      </div>
-       
-      <div class="info">
+    </div>
+    <div class="info">
         <h6><img src="/images/email.jpg" alt="">Damiprinter@gmail.com</h6>
         <h6><img src="/images/phone.png" alt="">+9779110065365</h6>
-        <h6><img src="/images/locationicon.jpg" alt="">kamal pokhari,kathmandu,nepal</h6>
-      </div>
-      <div class="sociallogo"><h6>follow us at :</h6>
-        
+        <h6><img src="/images/locationicon.jpg" alt="">kamal pokhari, kathmandu, nepal</h6>
+    </div>
+    <div class="sociallogo">
+        <h6>follow us at :</h6>
         <div class="slogos">
-        <img src="/images/reddit.png" alt="">
-        <img src="/images/facebook.png" alt="">
-        <img src="/images/twitter.png" alt="">
-        <img src="/images/instagram.png" alt="">
+            <img src="/images/reddit.png" alt="">
+            <img src="/images/facebook.png" alt="">
+            <img src="/images/twitter.png" alt="">
+            <img src="/images/instagram.png" alt="">
         </div>
-      </div>
-      
-    </footer>
+    </div>
+</footer>
 </html>
