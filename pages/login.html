@@ -1,63 +1,86 @@
 <!DOCTYPE html>
 <html>
-	<head>
-		<title>Register</title>
-		<meta charset="utf-8">
-		<meta content="author" name="author">
-		<link rel = "stylesheet" href="/css/style.css">
-    <script type="text/javascript"src = "/javascript/Formvalidation.js"></script>
 
-	</head>	
+<head>
+    <title>Login</title>
+    <meta charset="utf-8">
+    <meta content="author" name="author">
+    <link rel="stylesheet" href="../css/style.css">
+    <script type="text/javascript" src="./javascript/Formvalidation.js"></script>
+</head>
 
-	<body>
-        <header>
-          <figure>
-            <img src="/images/logo.png" alt="">
+<body>
+    <header>
+        <figure>
+            <img src="../images/logo.png" alt="">
         </figure>
-            <nav>
-                <ul>
-                  <li><a href="../index.html">HOME</a></li>
-                  <li><a href="/pages/product.html">PRODUCTS</a></li>
-                  <li><a href="/pages/blog.html">BLOG</a></li>
-                  <li><a href="/pages/about.html">ABOUTUS</a></li>
-                  <li><a href="/pages/research.html">RESEARCH</a></li>
-                  <li><a href="/pages/register.html" class="index">REGISTER</a></li>
-                  
-                </ul>
+        <nav>
+            <ul>
+                <li><a href="../index.html">HOME</a></li>
+                <li><a href="../pages/product.html">PRODUCTS</a></li>
+                <li><a href="../pages/blog.html">BLOG</a></li>
+                <li><a href="../pages/about.html">ABOUTUS</a></li>
+                <li><a href="../pages/research.html">RESEARCH</a></li>
+                <li><a href="../pages/register.html" class="index">REGISTER</a></li>
+            </ul>
+        </nav>
+    </header>
 
-            </nav>
-            
-        </header>
-      
-        <br>
-        <br>
-        <br>
-        <div class="login">
-    <form name="login" onsubmit="Formvalidate()">
-        <h1>Already have an account? SignIn </h1>
-        <br>
-      <br>
-      <label for="uname"><b>Username or Email</b></label>
-      <input type="text" placeholder="Enter Username / email" name="username" >
-      <br>
-      <br>
-  
-      <label for="psw"><b>Password</b></label>
-      <input type="password" placeholder="Enter Password" name="psw" >
-      <br>
-      <br>
-      <div class="logme">
-      <div class="log">
-        <input style="background-color: rgb(12, 245, 47);height: 20px; width: 70px;border: none;border-radius: 5px;
-        font-size: 15px;" type="submit" name="valid" value="Login" >
-      <label>
-        <input type="checkbox" checked="checked" name="remember"> Remember me
-      </label>
-      </div>
-      <br>
-     <a href="/pages/register.html" ><button type="button" class="backbutton">Back</button></a>
-  
-    
-    </form>
+    <br>
+    <br>
+    <br>
+    <div class="login">
+        <form name="login" onsubmit="Formvalidate()">
+            <h1>Already have an account? SignIn </h1>
+            <br>
+            <br>
+            <label for="uname"><b>Username or Email</b></label>
+            <input type="text" placeholder="Enter Username / email" name="username">
+            <br>
+            <br>
 
-  </div>
+            <label for="psw"><b>Password</b></label>
+            <input type="password" placeholder="Enter Password" name="psw">
+            <br>
+            <br>
+            <div class="logme">
+                <div class="log">
+                    <input style="background-color: rgb(12, 245, 47);height: 20px; width: 70px;border: none;border-radius: 5px;
+                    font-size: 15px;" type="submit" name="valid" value="Login">
+                    <label>
+                        <input type="checkbox" checked="checked" name="remember"> Remember me
+                    </label>
+                </div>
+                <br>
+                <a href="../pages/register.html"><button type="button" class="backbutton">Back</button></a>
+            </div>
+        </form>
+    </div>
+
+</body>
+
+<footer>
+    <div class="footerlogo">
+        <img src="./images/printer22.jpg" alt="">
+        <h6>powered by Damiprinter</h6>
+    </div>
+    <div class="copyright">
+        <h6> &#169 2024 Damiprinter privacy policy</h6>
+    </div>
+    <div class="info">
+        <h6><img src="./images/email.jpg" alt="">Damiprinter@gmail.com</h6>
+        <h6><img src="./images/phone.png" alt="">+9779110065365</h6>
+        <h6><img src="./images/locationicon.jpg" alt="">kamal pokhari, kathmandu, nepal</h6>
+    </div>
+    <div class="sociallogo">
+        <h6>follow us at :</h6>
+        <div class="slogos">
+            <img src="./images/reddit.png" alt="">
+            <img src="./images/facebook.png" alt="">
+            <img src="./images/twitter.png" alt="">
+            <img src="./images/instagram.png" alt="">
+        </div>
+    </div>
+</footer>
+
+</html>

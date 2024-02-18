@@ -1,83 +1,97 @@
 <!DOCTYPE html>
 <html>
-	<head>
-		<title>Register</title>
-		<meta charset="utf-8">
-		<meta content="author" name="author">
-		<link rel = "stylesheet" href="/css/style.css">
-    <script type="text/javascript"src = "/javascript/Formvalidation.js"></script>
 
-	</head>	
+<head>
+    <title>Register</title>
+    <meta charset="utf-8">
+    <meta content="author" name="author">
+    <link rel="stylesheet" href="../css/style.css">
+    <script type="text/javascript" src="/javascript/Formvalidation.js"></script>
+</head>
 
-	<body>
-        <header>
-          <figure>
-            <img src="/images/logo.png" alt="">
+<body>
+    <header>
+        <figure>
+            <img src="../images/logo.png" alt="">
         </figure>
-            <nav>
-                <ul>
-                  <li><a href="../index.html">HOME</a></li>
-                  <li><a href="/pages/product.html">PRODUCTS</a></li>
-                  <li><a href="/pages/blog.html">BLOG</a></li>
-                  <li><a href="/pages/about.html">ABOUTUS</a></li>
-                  <li><a href="/pages/research.html">RESEARCH</a></li>
-                  <li><a href="/pages/register.html" class="index">REGISTER</a></li>
-                  
-                </ul>
+        <nav>
+            <ul>
+                <li><a href="../index.html">HOME</a></li>
+                <li><a href="../pages/product.html">PRODUCTS</a></li>
+                <li><a href="../pages/blog.html">BLOG</a></li>
+                <li><a href="../pages/about.html">ABOUTUS</a></li>
+                <li><a href="../pages/research.html">RESEARCH</a></li>
+                <li><a href="../pages/register.html" class="index">REGISTER</a></li>
+            </ul>
+        </nav>
+    </header>
 
-            </nav>
-            
-        </header>
-      
-        <br>
-        <br>
-        <br>
-        <div class ="RegContainer" style="margin-top: 150px;">
-          <div class="register">
+    <br>
+    <br>
+    <br>
+    <div class="RegContainer" style="margin-top: 150px;">
+        <div class="register">
+            <form name="register" onsubmit="validateform()">
+                <h1>Don't Have an account? SignUp </h1>
+                <br>
+                <br>
 
-          <form name="register" onsubmit="validateform()">
-            <h1>Don't Have an account? SignUp </h1>
-            <br>
-            <br>
-
-            <label for="fname">FIRST NAME</label>
-            <input type="text" name="FName"  >
-            <br>
-            <br>
-            <label for="sname">LAST NAME</label>
-            <input type="text" name="SNAME"  >
-            <br>
-            <br>
-            <label for="email">EMAIL ADDRESS</label>
-            <input  name="email" type="text" >
-            <br>
-            <br>
-            <label for="uname">CREATE USERNAME</label>
-            <input name="uname" type="text"  >
-            <br>
-            <br>
-            <label for="password">CREATE PASSWORD</label>
-            <input name="Cpass" type="password" >
-            <br>
-            <br>
-            <label for="password">CONFIRM PASSWORD</label>
-            <input name="pass" type="password" >
-            <br>
-            <br>
-            <input style="background-color: rgb(12, 245, 47);height: 30px; width: 90px;border: none;border-radius: 5px;
-            font-size: 15px;" type="submit" name="valid" value="REGISTER" />
-          </form>
+                <label for="fname">FIRST NAME</label>
+                <input type="text" name="FName">
+                <br>
+                <br>
+                <label for="sname">LAST NAME</label>
+                <input type="text" name="SNAME">
+                <br>
+                <br>
+                <label for="email">EMAIL ADDRESS</label>
+                <input name="email" type="text">
+                <br>
+                <br>
+                <label for="uname">CREATE USERNAME</label>
+                <input name="uname" type="text">
+                <br>
+                <br>
+                <label for="password">CREATE PASSWORD</label>
+                <input name="Cpass" type="password">
+                <br>
+                <br>
+                <label for="password">CONFIRM PASSWORD</label>
+                <input name="pass" type="password">
+                <br>
+                <br>
+                <input style="background-color: rgb(12, 245, 47);height: 30px; width: 90px;border: none;border-radius: 5px;
+                    font-size: 15px;" type="submit" name="valid" value="REGISTER" />
+            </form>
         </div>
-          </div>
-        <div class="logon">
-          <h3>Already have an account? <a href="/pages/login.html" >login</a></h3>
-          
-        </div>
-        
+    </div>
+    <div class="logon">
+        <h3>Already have an account? <a href="../pages/login.html">login</a></h3>
+    </div>
 
-        
-        
-          
-	</body>
+</body>
+<footer>
+    <div class="footerlogo">
+        <img src="../images/printer22.jpg" alt="">
+        <h6>powered by Damiprinter</h6>
+    </div>
+    <div class="copyright">
+        <h6> &#169 2024 Damiprinter privacy policy</h6>
+    </div>
+    <div class="info">
+        <h6><img src="../images/email.jpg" alt="">Damiprinter@gmail.com</h6>
+        <h6><img src="../images/phone.png" alt="">+9779110065365</h6>
+        <h6><img src="../images/locationicon.jpg" alt="">kamal pokhari, kathmandu, nepal</h6>
+    </div>
+    <div class="sociallogo">
+        <h6>follow us at :</h6>
+        <div class="slogos">
+            <img src="../images/reddit.png" alt="">
+            <img src="../images/facebook.png" alt="">
+            <img src="../images/twitter.png" alt="">
+            <img src="../images/instagram.png" alt="">
+        </div>
+    </div>
+</footer>
+
 </html>
-
